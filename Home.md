@@ -1,7 +1,6 @@
 Welcome to the Ex4 wiki!
 
 ### How to Run The Game: 
-To run our project you must open 2 CMD windows simultaneously from within the project 
 First open two CMDs in one of them write the following line:
 `java -jar Ex4_Server_v0.0.jar 0` so that instead of 0 you can put any step in the range 0-15
 
@@ -16,7 +15,7 @@ After activating the server using this line, put the following line in the secon
 
 
 
-How to run tests:
+How to run the tests:
 If you want to test the code and run tests you will need to open two CMDs.
 In the first CMD write the following line: `java -jar Ex4_Server_v0.0.jar 0` to start the server.
 In the second CMD write the following line: `Python3 test_student_code.py`
