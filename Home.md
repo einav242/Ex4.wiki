@@ -10,7 +10,7 @@ After activating the server using this line, put the following line in the secon
 
  and press enter now the game is running, enjoy
 
-[V](  https://user-images.githubusercontent.com/93201414/148663710-3a22504b-71d7-4ba7-a9ef-b1444e761e39.mp4)
+[Watch a running video](  https://user-images.githubusercontent.com/93201414/148663710-3a22504b-71d7-4ba7-a9ef-b1444e761e39.mp4)
 
 
 
